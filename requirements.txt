@@ -1,0 +1,23 @@
+# Web Framework & Server
+fastapi>=0.110.0
+uvicorn[standard]>=0.28.0
+pydantic>=2.6.0
+python-multipart>=0.0.9
+
+# Document Ingestion & PDF Extraction
+pypdf>=4.1.0
+
+# Vector Embeddings & Similarity Search
+sentence-transformers>=2.5.0
+faiss-cpu>=1.8.0
+numpy>=1.26.0
+
+# LLM Generation (Local Ollama / Llama 3.2)
+ollama>=0.3.0
+
+# Environment Configuration
+python-dotenv>=1.0.1
+
+# Testing & Development
+pytest>=8.0.0
+httpx>=0.27.0
