@@ -68,12 +68,3 @@ uvicorn app.main:app --reload --port 8000
 Swagger UI will be available at: `http://localhost:8000/docs`
 
 ---
-
-## 📋 Incremental Implementation Roadmap (Sprint 1)
-
-1. [x] **Task 1: Project Scaffolding & Initial Structure (PDF folder & Ollama 3.2 configured)**
-2. [ ] **Task 2: Policy PDF Ingestion (PDF-only validation & text extraction)**
-3. [ ] **Task 3: Text Chunking, Embeddings & FAISS Vector Indexing**
-4. [ ] **Task 4: LLM Services (Mock Claude & Ollama Llama 3.2 Integration)**
-5. [ ] **Task 5: FastAPI Endpoints & Swagger Integration (Document Upload & Query)**
-6. [ ] **Task 6: Unit Tests & End-to-End Verification**
